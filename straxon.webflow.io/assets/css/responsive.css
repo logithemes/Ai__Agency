@@ -13,11 +13,6 @@
         color: var(--body-color);
     }
 
-    .home-digital-solutions-option {
-        padding-top: 35px;
-        padding-bottom: 35px;
-    }
-
     .little-boy-image-wrapper {
         right: -1%;
     }
@@ -1149,9 +1144,6 @@
     }
     .wrapper-404-img{max-width: 200px;}
 
-    .home-digital-solutions-option {
-        padding: 25px 15px;
-    }
 
     .team-member-information {
         padding-left: 0;
