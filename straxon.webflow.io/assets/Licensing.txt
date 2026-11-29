@@ -4,9 +4,18 @@ Image Credits and Licenses
 ====================================
 Image: hero-1.1.webp
    Source: Pexels
-   Photographer: Sound On
-   Original Image URL: https://www.pexels.com/photo/woman-enjoying-her-virtual-reality-goggles-3761260/
-   Direct Image URL:https://images.pexels.com/photos/3761260/pexels-photo-3761260.jpeg
+   Photographer:  Sound On 
+   Original Image URL: https://www.pexels.com/photo/woman-in-long-sleeve-shirt-wearing-vr-goggles-3761304/
+   Direct Image URL:https://images.pexels.com/photos/3761304/pexels-photo-3761304.jpeg
+   License: Pexels License
+   License URL:https://www.pexels.com/license/
+
+   ====================================
+Image: hero-2.1.webp
+   Source: Pexels
+   Photographer:  Sound On 
+   Original Image URL: https://www.pexels.com/photo/a-woman-in-black-suit-9142815/
+   Direct Image URL:https://images.pexels.com/photos/9142815/pexels-photo-9142815.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
