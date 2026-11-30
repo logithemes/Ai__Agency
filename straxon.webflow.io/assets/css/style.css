@@ -1290,6 +1290,14 @@ a:hover {
     overflow: hidden;
 }
 
+.navbar-three-menu-close {
+    position: absolute;
+    top: 16px;
+    right: 24px;
+    z-index: 6;
+    width: 44px;
+    height: 44px;
+}
 
 
 .navbar-three-hamburger {
@@ -1300,7 +1308,6 @@ a:hover {
     align-items: flex-start;
     background: transparent;
     border: 0;
-    color: inherit;
     padding-top: 15px;
     padding-bottom: 15px;
     padding-left: 15px;
