@@ -53,9 +53,74 @@
 
   window.initCounter = initCounter;
 
+    function initHomeThreeMenuAnimation() {
+        var menu = document.getElementById("mobileMenu");
+        var menuItems = menu && menu.querySelectorAll(
+            ".navbar-three-menu-close, .navbar-three-dropdown, .navbar-three-menu-right"
+        );
+
+        if (
+            !menu ||
+            !menuItems.length ||
+            !window.bootstrap ||
+            !window.bootstrap.Offcanvas ||
+            menu.dataset.gsapMenuInitialized ||
+            window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ) {
+            return;
+        }
+
+        menu.dataset.gsapMenuInitialized = "true";
+
+        var allowOffcanvasHide = false;
+        var finishCloseAfterReverse = false;
+        gsap.set(menuItems, { autoAlpha: 0, y: 24 });
+
+        var menuTimeline = gsap.timeline({
+            paused: true,
+            onReverseComplete: function() {
+                if (!finishCloseAfterReverse) return;
+
+                finishCloseAfterReverse = false;
+                allowOffcanvasHide = true;
+                window.bootstrap.Offcanvas.getOrCreateInstance(menu).hide();
+            }
+        });
+
+        menuTimeline.to(menuItems, {
+            autoAlpha: 1,
+            y: 0,
+            duration: 0.45,
+            ease: "power3.out",
+            stagger: 0.07
+        });
+
+        menu.addEventListener("show.bs.offcanvas", function() {
+            menuTimeline.restart();
+        });
+
+        menu.addEventListener("hide.bs.offcanvas", function(event) {
+            if (allowOffcanvasHide) {
+                allowOffcanvasHide = false;
+                return;
+            }
+
+            event.preventDefault();
+            if (menuTimeline.progress() === 0) {
+                allowOffcanvasHide = true;
+                window.bootstrap.Offcanvas.getOrCreateInstance(menu).hide();
+                return;
+            }
+
+            finishCloseAfterReverse = true;
+            menuTimeline.reverse();
+        });
+    }
+
     function initGSAPAnimations() {
         
         gsap.registerPlugin(ScrollTrigger, ModifiersPlugin);
+        initHomeThreeMenuAnimation();
 
         var brandingStack = document.querySelector(".home-three-branding-stack");
         if (brandingStack) {

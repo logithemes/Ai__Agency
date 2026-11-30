@@ -1299,6 +1299,10 @@ a:hover {
     height: 44px;
 }
 
+#mobileMenu:not(.show):not(.showing) .navbar-three-menu-close {
+    display: none;
+}
+
 
 .navbar-three-hamburger {
     grid-column-gap: 7px;
