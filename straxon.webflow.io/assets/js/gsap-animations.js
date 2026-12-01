@@ -56,7 +56,7 @@
     function initHomeThreeMenuAnimation() {
         var menu = document.getElementById("mobileMenu");
         var menuItems = menu && menu.querySelectorAll(
-            ".navbar-three-menu-close, .navbar-three-dropdown, .navbar-three-menu-right"
+            " .navbar-three-dropdown, .navbar-three-menu-right"
         );
 
         if (
