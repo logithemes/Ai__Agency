@@ -2,16 +2,16 @@ STYNERO - HTML TEMPLATE
 Image Credits and Licenses
 
 ====================================
-Image: hero-1.1.webp
+Image:  hero-one-01.webp
    Source: Pexels
-   Photographer:  Sound On 
-   Original Image URL: https://www.pexels.com/photo/woman-in-long-sleeve-shirt-wearing-vr-goggles-3761304/
-   Direct Image URL:https://images.pexels.com/photos/3761304/pexels-photo-3761304.jpeg
+   Photographer:   olia danilevich 
+   Original Image URL: https://www.pexels.com/photo/a-man-in-black-shirt-standing-near-gray-wall-while-wearing-vr-headset-5309570/
+   Direct Image URL:https://images.pexels.com/photos/5309570/pexels-photo-5309570.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
-
+ 
    ====================================
-Image: hero-2.1.webp
+Image: hero-one-02.webp
    Source: Pexels
    Photographer:  Sound On 
    Original Image URL: https://www.pexels.com/photo/a-woman-in-black-suit-9142815/
@@ -80,9 +80,9 @@ Image: service-digital-4.webp
 
    Image: portfolios-1.webp
    Source: Pexels
-   Photographer: Pavel Danilyuk
-   Original Image URL: https://www.pexels.com/photo/scientists-testing-a-device-8439001/
-   Direct Image URL:https://images.pexels.com/photos/8439001/pexels-photo-8439001.jpeg
+   Photographer:  Kyle Loftus
+   Original Image URL: https://www.pexels.com/photo/a-man-holding-a-camera-4170565/
+   Direct Image URL:https://images.pexels.com/photos/4170565/pexels-photo-4170565.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
@@ -90,9 +90,9 @@ Image: service-digital-4.webp
 
    Image: portfolios-2.webp
    Source: Pexels
-   Photographer:  Mikhail Nilov
-   Original Image URL:https://www.pexels.com/photo/people-using-computers-at-work-7988079/
-   Direct Image URL:https://images.pexels.com/photos/7988079/pexels-photo-7988079.jpeg
+   Photographer:   Dziana Hasanbekava
+   Original Image URL:https://www.pexels.com/photo/attentive-asian-woman-reading-book-with-interest-7626584/
+   Direct Image URL:https://images.pexels.com/photos/7626584/pexels-photo-7626584.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
@@ -101,8 +101,8 @@ Image: service-digital-4.webp
    Image: portfolios-3.webp
    Source: Pexels
    Photographer:  KATRIN BOLOVTSOVA
-   Original Image URL:https://www.pexels.com/photo/a-smartphone-with-blank-screen-beside-a-pair-of-ball-pens-6373128/
-   Direct Image URL: https://images.pexels.com/photos/6373128/pexels-photo-6373128.jpeg
+   Original Image URL:https://www.pexels.com/photo/person-writing-on-white-paper-on-white-table-4065892/
+   Direct Image URL: https://images.pexels.com/photos/4065892/pexels-photo-4065892.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
@@ -112,18 +112,18 @@ Image: service-digital-4.webp
    Source: Pexels
    Photographer:  Pavel Danilyuk 
 
-   Original Image URL:https://www.pexels.com/photo/a-woman-working-at-the-computer-7675023/
+   Original Image URL:https://www.pexels.com/photo/senior-man-using-digital-drawing-on-a-tablet-8001026/
 
-   Direct Image URL: https://images.pexels.com/photos/7675023/pexels-photo-7675023.jpeg
+   Direct Image URL: https://images.pexels.com/photos/8001026/pexels-photo-8001026.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
    
    Image: portfolios-5.webp
    Source: Pexels
-   Photographer: kaboompics
-   Original Image URL: https://www.pexels.com/photo/red-container-gift-boxes-on-white-surface-4397842/
-   Direct Image URL:https://images.pexels.com/photos/4397842/pexels-photo-4397842.jpeg
+   Photographer:  Ivan S
+   Original Image URL: https://www.pexels.com/photo/woman-writing-on-a-notebook-4240494/
+   Direct Image URL:https://images.pexels.com/photos/4240494/pexels-photo-4240494.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
@@ -355,7 +355,7 @@ HOEM TWO IMAGES START
 
 
 ====================================
-  Image: about-1.1.webp
+  Image: about-02.webp
    Source: Pexels
    Photographer: fauxels
 
@@ -367,7 +367,7 @@ HOEM TWO IMAGES START
 
 
 ====================================
-  Image: about-2.1.webp
+  Image: about-01.webp
    Source: Pexels
    Photographer:  Ketut Subiyanto
 
@@ -378,7 +378,7 @@ HOEM TWO IMAGES START
    License URL:https://www.pexels.com/license/
 
 ====================================
-  Image: about-3.1.webp
+  Image: about-03.webp
    Source: Pexels
    Photographer:  Ivan S
 
@@ -390,7 +390,7 @@ HOEM TWO IMAGES START
 
 
 ====================================
-  Image: about-4.1.webp
+  Image: about-04.webp
    Source: Pexels
    Photographer: Kindel Media
 
@@ -580,7 +580,7 @@ abstract-image
 
 
 ============================
- Image: service-2.1.webp
+ Image: service-09.webp
    Source: Pexels
    Photographer:  olia danilevich 
    Original Image URL:https://www.pexels.com/photo/a-man-in-black-shirt-standing-near-gray-wall-while-wearing-vr-headset-5309570/
@@ -590,7 +590,7 @@ abstract-image
    License URL:https://www.pexels.com/license/
 
 ============================
- Image: service-3.1.webp
+ Image: service-10.webp
    Source: Pexels
    Photographer:   Mikhail Nilov 
    Original Image URL:https://www.pexels.com/photo/men-working-on-a-computer-7988742/
@@ -599,7 +599,7 @@ abstract-image
    License URL:https://www.pexels.com/license/
 
 ============================
- Image:  service-1.1.webp
+ Image:  service-08.webp
    Source: Pexels
    Photographer:  fauxels
    Original Image URL:https://www.pexels.com/photo/photo-of-woman-using-computer-3184589/
@@ -892,14 +892,13 @@ License URL:https://www.pexels.com/license/
 
 
 ============================
-Image:  service-three-hero-1.webp
+Image:  service-hero-3.webp
 Source: Pexels
 Photographer:  cottonbro studio
 Original Image URL:https://www.pexels.com/photo/woman-in-gray-button-up-shirt-5119191/
 Direct Image URL:https://images.pexels.com/photos/5119191/pexels-photo-5119191.jpeg
 License: Pexels License
 License URL:https://www.pexels.com/license/
-
 
 ============================
 Image:  blog-1.webp
@@ -1016,3 +1015,42 @@ Original Image URL:https://www.pexels.com/photo/group-of-glad-multiracial-busine
 Direct Image URL:https://images.pexels.com/photos/5324969/pexels-photo-5324969.jpeg
 License: Pexels License
 License URL:https://www.pexels.com/license/
+
+
+
+# CLIENT DUMMY LOGOS – LICENSE INFORMATION
+
+Project: Stynero – AI & Digital Strategy Agency HTML Template
+
+Asset Type: Original Custom SVG Logos
+
+Creator: Original artwork created specifically for this template project.
+
+## LOGO FILES
+
+1. logo-1 – NOVA 
+2. logo-2 – ORBIT  
+3. logo-3 – VERTEX
+4. logo-4 – FORMA
+5. logo-5 – KINETIC
+6. logo-6 – AETHER
+
+## SOURCE & LICENSE
+
+Source: Original custom artwork created for this template project.
+
+Photographer / Designer: ChatGPT-generated original artwork.
+
+Original URL: Not applicable.
+
+Direct Image URL: Not applicable.
+
+License: These logos are original fictional designs created for this template. They do not contain third-party logos, images, fonts, or external design assets. No third-party attribution is required.
+
+License URL: Not applicable.
+
+## DISCLAIMER
+
+All logo names and designs are fictional and are provided for demonstration purposes only. They do not represent real companies, clients, partnerships, or endorsements.
+
+These logos are included as part of the Stynero HTML template's demonstration content.

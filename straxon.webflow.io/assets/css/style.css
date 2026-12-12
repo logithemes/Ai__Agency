@@ -1388,13 +1388,7 @@ a:hover {
     mask-image: linear-gradient(black, transparent);
 }
 
-.tp-home-about-story {
-    background-image: radial-gradient(circle at 77% 54%, #b460f126, #b460f100 25%),
-        url("../img/background/home-shape-bg.webp");
-    background-position: 0 0, 100% 47%;
-    background-repeat: repeat, no-repeat;
-    background-size: auto, 60%;
-}
+
 
 .girl-image-glow, .girl-image-glow-boy {
     background-image: radial-gradient(circle, #ce345952 8%, #f4497200 55%);
@@ -1509,10 +1503,10 @@ a:hover {
 }
 
 .home-two-hero-glow {
-    background-image: radial-gradient(circle at 90% 30%, #f4497282, #f4497200 18%), radial-gradient(circle at 50% 40%, #3938394d, #b264f300 31%), url(../img/background/home-two-hero-glow.webp);
-    background-position: 0 0, 0 0, 57% 7%;
-    background-repeat: repeat, repeat, no-repeat;
-    background-size: auto, auto, 437px;
+    background-image: radial-gradient(circle at 90% 30%, #f4497282, #f4497200 18%), radial-gradient(circle at 50% 40%, #3938394d, #b264f300 31%);
+    background-position: 0 0, 0 0;
+    background-repeat: repeat, repeat;
+    background-size: auto, auto;
 }
 
 .home-two-hero-buttons {
@@ -4915,13 +4909,6 @@ a:hover {
     height: 1px;
 }
 
-.team-details-approach-left {
-    background-image: url("../img/background/approach-team.svg");
-    background-position: 70% 0;
-    background-repeat: no-repeat;
-    background-size: auto;
-
-}
 
 .team-member-social-icons {
     grid-column-gap: 20px;
@@ -7057,6 +7044,8 @@ label {
 
     .tp-feature-devices {
       gap: 10px;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          padding-bottom: 30px;
     }
 
     .tp-feature-device {
