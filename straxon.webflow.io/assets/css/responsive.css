@@ -22,7 +22,7 @@
         grid-row-gap: 40px;
     }
 
-    .hero-heading-gap {
+    .hero-one-heading {
         margin-top: 25px;
         margin-bottom: 40px;
     }
@@ -419,7 +419,7 @@
         bottom: 30%;
     }
 
-    .girl-image-wrapper {
+    .home-one-left-img {
         left: 3%;
     }
 
@@ -448,7 +448,7 @@
 
         position: relative;
     }
-
+.hero-one-heading{padding: 0;}
 
     .home-one-service-cards {
         grid-column-gap: 5px;
@@ -464,7 +464,7 @@
         max-width: 350px;
     }
 
-    .hero-heading-gap {
+    .hero-one-heading {
         margin-bottom: 30px;
     }
 
@@ -1150,11 +1150,11 @@
     }
 
 
-    .girl-image-wrapper {
+    .home-one-left-img {
         width: 35%;
     }
 
-    .girl-image-glow {
+    .home-one-left-glow {
         min-width: 200%;
         min-height: 200%;
     }

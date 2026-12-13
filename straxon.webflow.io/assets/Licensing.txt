@@ -13,9 +13,9 @@ Image:  hero-one-01.webp
    ====================================
 Image: hero-one-02.webp
    Source: Pexels
-   Photographer:  Sound On 
-   Original Image URL: https://www.pexels.com/photo/a-woman-in-black-suit-9142815/
-   Direct Image URL:https://images.pexels.com/photos/9142815/pexels-photo-9142815.jpeg
+   Photographer:  Alena Darmel 
+   Original Image URL: https://www.pexels.com/photo/a-woman-holding-a-notebook-and-a-pen-7707010/
+   Direct Image URL:https://images.pexels.com/photos/7707010/pexels-photo-7707010.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
@@ -80,8 +80,8 @@ Image: service-digital-4.webp
 
    Image: portfolios-1.webp
    Source: Pexels
-   Photographer:  Kyle Loftus
-   Original Image URL: https://www.pexels.com/photo/a-man-holding-a-camera-4170565/
+   Photographer: AEN Studio
+   Original Image URL: https://www.pexels.com/photo/minimalist-workspace-with-open-laptop-on-round-table-28772545/
    Direct Image URL:https://images.pexels.com/photos/4170565/pexels-photo-4170565.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
@@ -90,9 +90,9 @@ Image: service-digital-4.webp
 
    Image: portfolios-2.webp
    Source: Pexels
-   Photographer:   Dziana Hasanbekava
-   Original Image URL:https://www.pexels.com/photo/attentive-asian-woman-reading-book-with-interest-7626584/
-   Direct Image URL:https://images.pexels.com/photos/7626584/pexels-photo-7626584.jpeg
+   Photographer:   Leeloo The First
+   Original Image URL:https://www.pexels.com/photo/a-laptop-and-camera-on-a-concrete-surface-7610530/
+   Direct Image URL:https://images.pexels.com/photos/7610530/pexels-photo-7610530.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
@@ -110,11 +110,11 @@ Image: service-digital-4.webp
 
    Image: portfolios-4.webp
    Source: Pexels
-   Photographer:  Pavel Danilyuk 
+   Photographer:   kaboompics
 
-   Original Image URL:https://www.pexels.com/photo/senior-man-using-digital-drawing-on-a-tablet-8001026/
+   Original Image URL:https://www.pexels.com/photo/bottles-and-jars-of-skincare-products-on-table-7321507/
 
-   Direct Image URL: https://images.pexels.com/photos/8001026/pexels-photo-8001026.jpeg
+   Direct Image URL: https://images.pexels.com/photos/7321507/pexels-photo-7321507.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
