@@ -252,11 +252,11 @@ Testimonials images start
 ====================================
    Image: author-1.webp
    Source: Pexels
-   Photographer:     Vincent Santamaria 
+   Photographer:   Daniel & Hannah Snipes 
 
-   Original Image URL:https://www.pexels.com/photo/portrait-of-a-business-professional-in-suit-37148308/
+   Original Image URL:https://www.pexels.com/photo/professional-portrait-of-confident-real-estate-agent-30004313/
 
-   Direct Image URL:https://images.pexels.com/photos/37148308/pexels-photo-37148308.jpeg
+   Direct Image URL:https://images.pexels.com/photos/30004313/pexels-photo-30004313.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
@@ -284,11 +284,11 @@ Testimonials images start
 ====================================
    Image: author-4.webp
    Source: Pexels
-   Photographer:   Norton Alpheu 
+   Photographer:   Christoph Sixt
 
-   Original Image URL:https://www.pexels.com/photo/handsome-man-in-elegant-jacket-17218597/
+   Original Image URL:https://www.pexels.com/photo/professional-portrait-of-a-smiling-man-in-business-attire-29856511/
 
-   Direct Image URL:https://images.pexels.com/photos/17218597/pexels-photo-17218597.png
+   Direct Image URL:https://images.pexels.com/photos/29856511/pexels-photo-29856511.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
