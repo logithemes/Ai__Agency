@@ -1044,8 +1044,7 @@ a:hover {
 .home-three-hero-wordmark {
     margin: 0;
  
-    font-family: var(--tp-font-body);
-    font-size: clamp(64px, 11vw, 190px);
+    font-size:clamp(64px, 15vw, 190px);
   
     text-transform: uppercase;
     white-space: nowrap;
@@ -1489,18 +1488,7 @@ mask-image: var(--tp-mask-gradient);}
     display: flex;
 }
 
-.home-two-hero-image-button {
-    grid-column-gap: 10px;
-    grid-row-gap: 10px;
-    background-color: var(--tp-body-bg);
-    border-top-left-radius: 30px;
-    justify-content: center;
-    align-items: center;
-    padding: 40px 50px 30px;
-    display: flex;
-    position: absolute;
-    inset: auto 0% 0% auto;
-}
+
 .home-two-about-us-text img{width: 70px;height: 70px;}
 .home-two-hero-glow {
     background-image: radial-gradient(circle at 90% 30%, #f4497282, #f4497200 18%), radial-gradient(circle at 50% 40%, #3938394d, #b264f300 31%);
@@ -3717,7 +3705,8 @@ mask-image: var(--tp-mask-gradient);}
     display: flex;
 }
 
-.project-hover-wrapper:hover .portfolio-marquee {
+
+.home-one-cards:hover .portfolio-marquee {
     opacity: 1;
 }
 .project-hover-wrapper{position: relative;overflow: hidden;}
@@ -3735,6 +3724,7 @@ mask-image: var(--tp-mask-gradient);}
     overflow: hidden;
     min-height: 500px;
     aspect-ratio: 16 / 9;
+    flex-direction: column;
 }
 
 .home-one-work .portfolio-card-image>img {
@@ -4447,6 +4437,7 @@ mask-image: var(--tp-mask-gradient);}
     background-color: #050610b3;
     position: absolute;
     inset: 0%;
+    opacity: 0.4;
 }
 
 .about-two-process-heading {
@@ -4851,7 +4842,7 @@ mask-image: var(--tp-mask-gradient);}
 .member-image {
     width: 100%;
     position: relative;
-    max-height: 400px;
+    max-height: 500px;
     /* mask-image: url('../img/team/team-bg-mask.svg');
     mask-size: 100% 100%;
     mask-repeat: no-repeat; */
@@ -5028,7 +5019,11 @@ mask-image: var(--tp-mask-gradient);}
     line-height: 30px;
     position: relative;
 }
-
+.home-three-hero-wordmark-img{    vertical-align: middle;    background-position: 0 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 196px;
+    display: inline-block;background-image: url('https://cdn.prod.website-files.com/68efdb35db90f2ad02b2fe4b/693ad24ad373d2e2bc4cdcdd_about-text-image.avif');height: 90px;}
 .skills-options {
     grid-column-gap: 4px;
     grid-row-gap: 4px;
@@ -5826,7 +5821,7 @@ label {
     isolation: isolate;
     display: flex;
     width: min(100%, 360px);
-    border: 1px solid #d43fc5;
+    border: 1px solid var(--tp-arrow-bg);
     border-radius: 60px;
     overflow: hidden;
 }
@@ -5838,7 +5833,7 @@ label {
     inset: 1px auto 1px 1px;
     width: calc(50% - 1px);
     border-radius: 60px;
-    background-image: linear-gradient(119deg, #f3476e, #af6aec);
+    background: var(--tp-primary-color);
     pointer-events: none;
     transition: transform var(--transition-medium) ease-in-out;
 }
@@ -5874,10 +5869,7 @@ label {
 }
 
 .pricing-bg {
-    background-image: linear-gradient(3deg,
-            #b264f34d,
-            #fe4d5833 17%,
-            #fe4d5800 45%);
+    background-image:linear-gradient(3deg,            #e1101042,            #e110104a 17%,            #fe4d5800 45%)
 }
 
 .pricing-top {
@@ -5895,14 +5887,11 @@ label {
 .pricing-bottom-text {
     text-align: center;
     text-transform: capitalize;
-    -webkit-text-fill-color: transparent;
-    background-image: linear-gradient(102deg, #ee4e77, #b26ae9);
-    -webkit-background-clip: text;
-    background-clip: text;
     margin-left: auto;
     margin-right: auto;
     font-size: 14px;
     line-height: 24px;
+    color: var(--tp-arrow-bg);
 }
 
 .pricing-bottom-text-two {
@@ -5944,7 +5933,7 @@ label {
 }
 
 .tick-icon-wrapper {
-    background-image: linear-gradient(125deg, #fe4d58, #b264f3);
+    background:var(--tp-primary-color);
     flex: none;
     justify-content: center;
     align-items: center;
@@ -5955,7 +5944,7 @@ label {
 }
 
 .most-popular-batch {
-    background-image: linear-gradient(106deg, #fe4d58, #b264f3);
+    background-image: var(--tp-arrow-bg);
     border-radius: 30px;
     padding: 1px;
     position: absolute;
@@ -5966,7 +5955,7 @@ label {
 
 .tp-active {
     color: var(--tp-bg-white);
-    background-image: linear-gradient(119deg, #f3476e, #af6aec);
+    background-image: var(--tp-arrow-bg);
     transition: var(--transition-medium);
 }
 

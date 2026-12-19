@@ -80,9 +80,9 @@ Image: service-digital-4.webp
 
    Image: portfolios-1.webp
    Source: Pexels
-   Photographer: AEN Studio
-   Original Image URL: https://www.pexels.com/photo/minimalist-workspace-with-open-laptop-on-round-table-28772545/
-   Direct Image URL:https://images.pexels.com/photos/4170565/pexels-photo-4170565.jpeg
+   Photographer:  AEN Studio
+   Original Image URL: https://www.pexels.com/photo/sleek-laptop-on-minimalist-round-table-28772547/
+   Direct Image URL:https://images.pexels.com/photos/28772547/pexels-photo-28772547.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
@@ -636,9 +636,9 @@ TEAM MATES IMAGES
 ============================
 Image:  team-1.webp
    Source: Pexels
-   Photographer:   ilayda 0700 
-   Original Image URL:https://www.pexels.com/photo/portrait-of-smiling-woman-in-black-turtleneck-36593089/
-   Direct Image URL:https://images.pexels.com/photos/36593089/pexels-photo-36593089.jpeg
+   Photographer:   ANTONI SHKRABA production
+   Original Image URL:https://www.pexels.com/photo/man-in-white-button-up-shirt-and-brown-suit-smiling-8837558/
+   Direct Image URL:https://images.pexels.com/photos/8837558/pexels-photo-8837558.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
@@ -646,9 +646,9 @@ Image:  team-1.webp
 ============================
 Image:  team-2.webp
    Source: Pexels
-   Photographer:  DETTY IMAGES
-   Original Image URL:https://www.pexels.com/photo/thoughtful-man-in-black-turtleneck-on-brown-background-30254254/
-   Direct Image URL:https://images.pexels.com/photos/30254254/pexels-photo-30254254.jpeg
+   Photographer:  Daniel & Hannah Snipes 
+   Original Image URL:https://www.pexels.com/photo/professional-headshot-of-smiling-businessman-30004315/
+   Direct Image URL:https://images.pexels.com/photos/30004315/pexels-photo-30004315.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
@@ -656,9 +656,9 @@ Image:  team-2.webp
 ============================
 Image:  team-3.webp
    Source: Pexels
-   Photographer:   K H
-   Original Image URL:https://www.pexels.com/photo/portrait-of-a-man-in-minimalist-style-37712385/
-   Direct Image URL:https://images.pexels.com/photos/37712385/pexels-photo-37712385.jpeg
+   Photographer:  Abhishek Shekhawat
+   Original Image URL:https://www.pexels.com/photo/confident-business-professional-portrait-indoors-38889921/
+   Direct Image URL:https://images.pexels.com/photos/38889921/pexels-photo-38889921.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
@@ -685,10 +685,10 @@ Image:  team-5.webp
       ============================
 Image:  team-6.webp
    Source: Pexels
-   Photographer:    Max Weiß Erfahrungen
-   Original Image URL:https://www.pexels.com/photo/man-in-a-white-t-shirt-standing-with-arms-crossed-20097455/
+   Photographer: Uiliam Nörnberg
+   Original Image URL:https://www.pexels.com/photo/professional-portrait-of-a-smiling-man-30767572/
 
-   Direct Image URL:https://images.pexels.com/photos/20097455/pexels-photo-20097455.png
+   Direct Image URL:https://images.pexels.com/photos/30767572/pexels-photo-30767572.jpeg
    License: Pexels License
    License URL:https://www.pexels.com/license/
 
