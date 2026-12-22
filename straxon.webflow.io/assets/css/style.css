@@ -2267,6 +2267,8 @@ mask-image: var(--tp-mask-gradient);}
     background-image: linear-gradient(102deg, #05061000, #050610b3 74%);
     position: absolute;
     inset: 0%;
+    width: 100%;
+    height: 100%;
 }
 
 .service-card {
@@ -2307,7 +2309,8 @@ mask-image: var(--tp-mask-gradient);}
 
 .service-one-images {
     width: 100%;
-    height: 100%;
+   border-radius: 30px;
+       object-position: top center;
 }
 
 .home-one-services-list {
@@ -3055,14 +3058,12 @@ mask-image: var(--tp-mask-gradient);}
     min-height: 420px;
     overflow: hidden;
 }
-
+.home-two-portfolio-section{position: relative;height: 100%;}
+/* .home-two-portfolio-section{position: absolute;bottom: 0;left: 0;right : 0;width: 100%;height: 1px;background-color: var(--tp-border-color);} */
 .portfolio-sticky-images {
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 100%;
+
     margin: 0;
-    z-index: 1;
+
 }
 
 .portfolio-counter {
@@ -3076,8 +3077,11 @@ mask-image: var(--tp-mask-gradient);}
 
 .home-two-portfolio-wrapper {
     width: 100%;
-    aspect-ratio: 455 / 166;
+    aspect-ratio: 16 / 7;
     overflow: hidden;
+    max-height : 100%;
+  
+    border-radius: 30px;
 }
 .home-two-projects-description{max-width: 400px;margin-left: auto;}
 /* ---------- expandable cards (your exact design) ---------- */
@@ -3485,7 +3489,7 @@ mask-image: var(--tp-mask-gradient);}
 }
 
 .home-one-why-top-link i {
-    color: #c42a43;
+    color: var(--tp-primary-color);
 }
 
 .home-one-why-intro {
@@ -3525,11 +3529,7 @@ mask-image: var(--tp-mask-gradient);}
 }
 
 .home-one-why-avatar-more {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    color: #fff;
-    background: #c42a43;
+       background-color: var(--tp-arrow-bg);
     font-size: 22px;
     line-height: 1;
 }
@@ -4640,8 +4640,8 @@ mask-image: var(--tp-mask-gradient);}
     max-width: 550px;
     margin-bottom: 24px;
 }
-
-.home-three-faq-box :last-child .faq-border {
+.home-three-faq-box{display: flex;flex-direction: column;}
+.home-three-faq-box .faq-border:last-child {
     border-bottom: 0;
 }
 
@@ -6846,7 +6846,10 @@ label {
 }
 
 .footer-contact-border {
-    background-image: linear-gradient(#fe4d58, #d43fc5 50%, #b264f3);
+    background-image: linear-gradient(144deg,
+            var(--tp-light-red),
+            var(--tp-red) 47%,
+            var(--tp-dark-red));
     width: 2px;
 }
 

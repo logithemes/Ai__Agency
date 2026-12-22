@@ -472,7 +472,7 @@ portfolioImages.forEach(function (image) {
                     height: "100%",
                     ease: "none",
                     scrollTrigger: {
-                        trigger: ".home-two-portfolio",
+                        trigger: ".home-two-portfolio-section",
                         start: "top bottom",
                         end: "bottom top",
                         scrub: true
