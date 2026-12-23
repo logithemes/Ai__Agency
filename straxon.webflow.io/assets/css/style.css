@@ -2794,17 +2794,6 @@ mask-image: var(--tp-mask-gradient);}
 }
 
 .home-two-testimonial{position: relative;overflow: hidden;}
-.home-two-testimonial-backdrop {
-    background-image: var(--tp-gradient-overlay);
-    border-bottom: 1px solid var(--tp-border-color);
-    border-radius: 30px 30px 0 0;
-    width: 100%;
-    max-width: 1290px;
-    height: 100%;
-    position: absolute;
-    top: 0;
-    z-index: -1;
-}
 
 .home-two-testimonial {
     position: relative;
@@ -2839,7 +2828,7 @@ mask-image: var(--tp-mask-gradient);}
 
 .home-two-slider-wrapper {
     box-sizing: border-box;
-    flex: 0 0 100%;
+    flex: 0 0 80%;
     padding: 20px;
 }
 .home-two-testimonial-slide {
@@ -2906,8 +2895,8 @@ mask-image: var(--tp-mask-gradient);}
     font-weight: 400;
 }
 
-.home-two-quote-icon-wrapper {width: 80px;height: 56px;}
-.home-two-quote-icon-wrapper img{width: 100%;}
+
+.home-two-quote-icon-wrapper i{font-size: 80px;}
 .home-two-testimonial-portrait {
     width: 100%;
     height: 450px;
@@ -3567,10 +3556,10 @@ mask-image: var(--tp-mask-gradient);}
     text-transform: uppercase;
 }
 
-.home-one-why-project-link {
+.why-project-link {
     max-width: 200px;
 }
-
+.why-project-link .tp-button-wrapper{}
 @media (min-width: 992px) {
     .home-one-why-cards > div:first-child .home-one-why-card {
         border-radius: 16px 0 0 16px;

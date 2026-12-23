@@ -1042,6 +1042,7 @@
      .tp-home-one-testimonials {
         padding: 80px 0;
       }
+      .home-two-slider-wrapper{flex: 0 0 100%;}
       .home-two-slider-wrapper, .home-two-testimonial-slide{padding: 15px;}
 .home-two-quote-icon-wrapper{    width: 40px;
     height: auto;}
