@@ -3026,9 +3026,7 @@ mask-image: var(--tp-mask-gradient);}
 /*---------------------------------
    couner sticky css start
 ---------------------------------*/
-.portfolio-sticky-wrapper {
-    position: relative;
-}
+
 
 .portfolio-sticky-inner {
     position: relative;
@@ -3039,40 +3037,217 @@ mask-image: var(--tp-mask-gradient);}
     position: relative;
 }
 
-.home-two-portfolio-img-wrapper {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    position: relative;
-    min-height: 420px;
-    overflow: hidden;
-}
-.home-two-portfolio-section{position: relative;height: 100%;}
-/* .home-two-portfolio-section{position: absolute;bottom: 0;left: 0;right : 0;width: 100%;height: 1px;background-color: var(--tp-border-color);} */
 .portfolio-sticky-images {
 
     margin: 0;
 
 }
 
-.portfolio-counter {
-    position: absolute;
-    left: 0;
-    top: 0;
-    opacity: 0;
-    transform: translateY(0);
-    font-family: var(--tp-font-heading);
+/* Home Two portfolio showcase cards */
+.home-two-portfolio-section {
+    background-color: #141414;
+    padding: 100px 0;
 }
 
-.home-two-portfolio-wrapper {
-    width: 100%;
-    aspect-ratio: 16 / 7;
-    overflow: hidden;
-    max-height : 100%;
-  
-    border-radius: 30px;
+.home-two-projects-description {
+    max-width: 400px;
+    margin-left: auto;
 }
-.home-two-projects-description{max-width: 400px;margin-left: auto;}
+
+.portfolio-sticky-inner {
+    min-height: 0;
+}
+
+.portfolio-showcase-row {
+    margin-bottom: 48px;
+}
+
+.portfolio-showcase-row:last-child {
+    margin-bottom: 0;
+}
+
+.portfolio-year-column {
+    padding-top: 8px;
+}
+
+.portfolio-year-column-end .portfolio-year-label {
+    justify-content: flex-end;
+}
+
+.portfolio-year-label {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    color: #f7f7f7;
+    font-size: clamp(30px, 3vw, 48px);
+    font-weight: 600;
+    line-height: 1;
+}
+
+.portfolio-year-rule {
+    height: 1px;
+    flex: 1;
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.portfolio-showcase-card {
+    overflow: hidden;
+    border-radius: 16px;
+    background-color: #1d1e20;
+}
+
+.portfolio-showcase-link {
+    display: block;
+    color: #f7f7f7;
+    text-decoration: none;
+}
+
+.portfolio-showcase-topbar {
+  
+    padding: 20px 34px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #b7b7b7;
+    font-size: 16px;
+}
+
+.portfolio-showcase-dots {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.portfolio-showcase-dots i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #626262;
+}
+
+.portfolio-showcase-dots i.is-active {
+    background-color: #fff;
+}
+
+.portfolio-showcase-image {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 960 / 350;
+    background-color: #303030;
+}
+
+.portfolio-showcase-image::after {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.28);
+    content: "";
+}
+
+.portfolio-showcase-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+.portfolio-showcase-link:hover .portfolio-showcase-image img {
+    transform: scale(1.03);
+}
+
+.portfolio-showcase-caption {
+    min-height: 90px;
+    padding: 20px 34px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.portfolio-showcase-caption h3 {
+    margin: 0;
+    color: #f7f7f7;
+    font-size: clamp(20px, 2vw, 30px);
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.portfolio-showcase-caption > span {
+    flex: 0 0 auto;
+    padding: 6px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50px;
+    color: #f7f7f7;
+    font-size: 11px;
+    line-height: 1;
+}
+
+@media (max-width: 991.98px) {
+    .home-two-portfolio-section {
+        padding: 70px 0;
+    }
+
+    .portfolio-showcase-row {
+        row-gap: 18px;
+    }
+
+    .portfolio-year-column {
+        padding-top: 0;
+    }
+
+    .portfolio-year-column-end .portfolio-year-label {
+        justify-content: flex-start;
+    }
+
+    .portfolio-year-label {
+        max-width: 240px;
+        font-size: 30px;
+    }
+
+    .portfolio-year-column-end .portfolio-year-rule {
+        display: none;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .home-two-portfolio-section {
+        padding: 50px 0;
+    }
+
+    .portfolio-showcase-row {
+        margin-bottom: 36px;
+    }
+
+    .portfolio-showcase-topbar {
+        min-height: 60px;
+        padding: 16px 18px;
+        font-size: 16px;
+    }
+
+    .portfolio-showcase-dots {
+        gap: 6px;
+    }
+
+    .portfolio-showcase-dots i {
+        width: 9px;
+        height: 9px;
+    }
+
+    .portfolio-showcase-caption {
+        min-height: 76px;
+        padding: 16px 18px;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .portfolio-showcase-caption > span {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+}
+
 /* ---------- expandable cards (your exact design) ---------- */
 .process-flex {
     display: flex;
@@ -3858,8 +4033,7 @@ mask-image: var(--tp-mask-gradient);}
 .portfolio-showcase-card {
     position: relative;
     display: block;
-    aspect-ratio: 1.2 / 1;
-    min-height: 420px;
+
     overflow: hidden;
     border: 1px solid rgba(255, 255, 255, 0.22);
     border-radius: 18px;
