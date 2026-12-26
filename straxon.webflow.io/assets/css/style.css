@@ -83,6 +83,7 @@ Root Variables
     --tp-bg-icon : #28282b;
     --tp-icon-color: #ffffffa1;
     --tp-dot-shadow : 0 4px 24px #f44506b3, inset 0 3px 10px #ffc7b3bf;
+     --bw-dot: rgba(255, 255, 255, .12);
     /* Bg-gradient */
     --tp-section-gradient-bg:
         radial-gradient(circle at 32%, rgba(180, 96, 241, 0.29), transparent 16%),
@@ -1864,6 +1865,95 @@ mask-image: var(--tp-mask-gradient);}
     z-index: 2;
     position: relative;
 }
+
+/* Brand first. Build next */
+.bw-section {
+    padding: clamp(40px, 6vw, 80px) 0;
+    
+    background-image: radial-gradient(var(--bw-dot) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+
+  /* ---------- card ---------- */
+  .bw-card {
+    margin-top: clamp(28px, 4vw, 56px);
+    padding: clamp(32px, 5vw, 72px) 24px clamp(28px, 4vw, 48px);
+    border-radius: clamp(24px, 3vw, 40px);
+    background: var(--tp-bg-box);
+    text-align: center;
+  }
+
+  .bw-switch-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(16px, 3.5vw, 48px);
+  }
+
+  .bw-word {
+    padding: 0;
+    border: 0;
+    background: none;
+   
+    font-size: clamp(44px, 9.5vw, 120px);
+    letter-spacing: -.04em;
+    line-height: 1;
+    color: #8b908a;
+    cursor: pointer;
+    transition: color .4s ease;
+  }
+  .bw-word.is-active { color: var(--tp-common-white); }
+
+  /* the pill toggle */
+  .bw-switch {
+    --pad: 6px;
+    position: relative;
+    flex: 0 0 auto;
+    width: clamp(72px, 9vw, 142px);
+    height: clamp(36px, 4.6vw, 68px);
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, .55);
+    border-radius: 999px;
+    background: transparent;
+    cursor: pointer;
+    transition: border-color .4s ease;
+  }
+  .bw-switch:focus-visible { outline: 2px solid var(--bw-accent); outline-offset: 4px; }
+  .bw-switch.is-web { border-color: var(--tp-primary-color); }
+
+  .bw-knob {
+    position: absolute;
+    top: var(--pad);
+    left: var(--pad);
+    height: calc(100% - var(--pad) * 2);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--tp-bg-white);
+    transition: background .4s ease;
+  }
+  .bw-switch.is-web .bw-knob { background: var(--tp-primary-color); }
+
+  /* text under the toggle */
+  /* panels sit on top of each other, so the card is always as tall as the longest one */
+  .bw-content { display: grid; margin: clamp(24px, 3.5vw, 44px) auto 0; max-width: 520px; }
+  .bw-panel { grid-area: 1 / 1; opacity: 0; visibility: hidden; }
+  .bw-panel.is-active { opacity: 1; visibility: visible; }
+  .bw-title { margin: 0 0 12px; letter-spacing: -.02em; }
+  .bw-desc { margin: 0 0 18px; font-size: clamp(14px, 1.4vw, 16px); line-height: 1.5; color: var(--bw-muted); }
+  .bw-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: var(--bw-text);
+  }
+  .bw-tag::before {
+    content: "";
+    width: 1px;
+    height: 14px;
+    background: var(--tp-primary-color);
+  }
 
 /*---------------------------------
      service css start 
