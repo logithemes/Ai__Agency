@@ -106,6 +106,24 @@
 
 }
 
+@media screen and (max-width: 767.98px) {
+    
+
+    .home-three-cutting-edge a {
+        min-height: 142px;
+        padding: 22px 20px 22px 24px;
+        gap: 14px;
+    }
+
+
+    .home-three-cutting-edge a > span {
+        width: 58px;
+        height: 58px;
+        flex-basis: 58px;
+        font-size: 22px;
+    }
+}
+
 @media screen and (min-width: 1280px) {
 
     .blog-two-image,
@@ -584,28 +602,6 @@
     }
 
 
-
-    .home-three-digital-hover-box {
-        background-color: #050610b3;
-        justify-content: center;
-        align-items: center;
-        padding-top: 20px;
-        padding-bottom: 20px;
-        opacity: 0.9;
-        padding-left: 18px;
-        padding-right: 18px;
-    }
-
-    .home-three-digital-hover-box p {
-        font-size: 14px;
-        line-height: 22px;
-    }
-
-    .hover-hide,
-    .hover-hide-des {
-        transform: translateY(0);
-        opacity: 1;
-    }
 
     .about-one-counter-right {
         grid-template-rows: auto;
