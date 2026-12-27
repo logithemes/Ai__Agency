@@ -1541,7 +1541,7 @@ mask-image: var(--tp-mask-gradient);}
     position: relative;
     height: min(72vh, 700px);
     min-height: min(520px, calc(100vh - 140px));
-    overflow: hidden;
+    overflow: clip;
 }
 
 .home-three-branding-stack.is-stacked .home-three-brand-item {
@@ -1882,6 +1882,7 @@ mask-image: var(--tp-mask-gradient);}
     border-radius: clamp(24px, 3vw, 40px);
     background: var(--tp-bg-box);
     text-align: center;
+        box-shadow: 0 4px 20px rgb(0 0 0 / 43%);
   }
 
   .bw-switch-row {
@@ -4921,7 +4922,7 @@ mask-image: var(--tp-mask-gradient);}
     flex-flow: column;
     align-items: end;
     justify-content: end;
-    padding: 0 20px;
+    padding: 0 30px;
 }
 
 .faq-img-inner img {
@@ -7328,3 +7329,5 @@ label {
         padding: 22px 14px;
     }
 }
+
+

@@ -143,12 +143,13 @@
               var brandingTimeline = gsap.timeline({
                 scrollTrigger: {
                   trigger: brandingStack,
-                  start: "top top+=100",
+                  start: "top top",
                   end: function() {
                     return "+=" + window.innerHeight * (servicePanels.length - 1);
                   },
                   pin: true,
                   pinSpacing: true,
+                  anticipatePin: 1,
                   scrub: 1,
                   invalidateOnRefresh: true
                 }
