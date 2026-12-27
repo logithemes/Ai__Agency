@@ -1543,110 +1543,6 @@ a:hover {
 }
 
 
-.home-three-branding-stack {
-    display: grid;
-    gap: clamp(64px, 10vh, 120px);
-}
-
-.home-three-brand-item {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: clamp(24px, 5vw, 72px);
-    align-items: center;
-    min-height: 560px;
-}
-
-.home-three-brand-card {
-    position: relative;
-    /* min-height: 560px; */
-    overflow: hidden;
-    border-radius: 34px;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    display: grid;
-    height: 100%;
-    min-height: 420px;
-}
-
-.home-three-branding-stack.is-stacked {
-    position: relative;
-    height: min(72vh, 700px);
-    min-height: min(520px, calc(100vh - 140px));
-    overflow: clip;
-}
-
-.home-three-branding-stack.is-stacked .home-three-brand-item {
-    position: absolute;
-    inset: 0;
-    min-height: 0;
-    background: var(--tp-body-bg);
-    border-radius: 24px;
-}
-
-.home-three-branding-stack.is-stacked .home-three-brand-card {
-    height: 100%;
-    min-height: 0;
-}
-
-@media (max-width: 991px) {
-    .home-three-branding-stack {
-        gap: 72px;
-    }
-
-    .home-three-brand-item {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 28px;
-        min-height: 0;
-    }
-
-    .home-three-brand-card {
-        min-height: 360px;
-    }
-
-    .home-three-brand-copy {
-        padding-left: 0;
-    }
-}
-
-.home-three-services-tags i {
-    padding: 0 5px;
-}
-
-.home-three-brand-image {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-.home-three-brand-copy {
-    padding-left: 10px;
-}
-
-.home-three-brand-tags {
-    row-gap: 20px;
-}
-
-.home-three-brand-tag-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 16px 24px;
-    border-radius: 999px;
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    background: rgba(255, 255, 255, 0.02);
-    color: rgba(255, 255, 255, 0.9);
-    font-size: 1.05rem;
-    font-weight: 400;
-    line-height: 1;
-}
-
-.home-three-brand-tag-item i {
-    font-size: 1.1rem;
-    opacity: 0.85;
-}
-
-
 .tp-flower {
     align-self: flex-end;
     margin-bottom: 20px;
@@ -7463,6 +7359,74 @@ label {
         width: min(18vw, 72px);
         font-size: 1.6rem;
     }
+}
+
+/* Home three service showcase carousel */
+.home-three-branding {
+    overflow: hidden;
+}
+
+.home-three-branding .home-three-service-swiper {
+    width: 100%;
+    overflow: hidden;
+    border-top: 1px solid var(--tp-border-color);
+    border-bottom: 1px solid var(--tp-border-color);
+}
+
+.home-three-service-swiper .swiper-slide {
+    height: auto;
+    border-right: 1px solid  var(--tp-border-color);
+}
+
+.home-three-service-showcase-card {
+    min-height: 750px;
+    padding: 80px 28px;
+    flex-direction: column;
+    text-align: center;
+}
+
+.home-three-service-showcase-card:hover {
+    color: inherit;
+}
+
+.home-three-service-showcase-tag {
+    min-height: 37px;
+    padding: 5px 25px;
+    border: 1px solid var(--tp-border-color);
+    border-radius: 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--tp-font-heading);
+    font-size: 15px;
+    letter-spacing: 2px;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.home-three-service-showcase-tag::before {
+    content: "•";
+    margin-right: 7px;
+    font-family: var(--tp-font-body);
+    font-size: 13px;
+}
+
+.home-three-service-showcase-card h3 {
+    min-height: 67px;
+    margin: 27px 0 68px;   
+}
+
+.home-three-service-showcase-card img {
+    display: block;
+    width: min(100%, 280px);
+    aspect-ratio: 1.42;
+    object-fit: cover;
+}
+
+ .home-three-service-showcase-arrow {
+    width: 80px;
+    height: 80px;
+    margin-top: auto;
 }
 
 .landing-feature-showcase {

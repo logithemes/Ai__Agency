@@ -124,6 +124,44 @@
     }
 }
 
+@media screen and (min-width: 768px) and (max-width: 1199.98px) {
+    .home-three-service-showcase-card {
+        min-height: 680px;
+        padding: 65px 20px;
+    }
+
+    .home-three-service-showcase-card h3 {
+        margin: 24px 0 52px;
+        font-size: 24px;
+    }
+
+    .home-three-service-showcase-arrow {
+        width: 70px;
+        height: 70px;
+    }
+}
+
+@media screen and (max-width: 767.98px) {
+    .home-three-service-showcase-card {
+        min-height: 640px;
+        padding: 55px 24px;
+    }
+
+    .home-three-service-showcase-card h3 {
+        margin: 24px 0 42px;
+        font-size: 25px;
+    }
+
+    .home-three-service-showcase-card img {
+        width: min(100%, 320px);
+    }
+
+    .home-three-service-showcase-arrow {
+        width: 70px;
+        height: 70px;
+    }
+}
+
 @media screen and (min-width: 1280px) {
 
     .blog-two-image,

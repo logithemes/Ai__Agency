@@ -122,56 +122,6 @@
         gsap.registerPlugin(ScrollTrigger, ModifiersPlugin);
         initHomeThreeMenuAnimation();
 
-        var brandingStack = document.querySelector(".home-three-branding-stack");
-        if (brandingStack) {
-          var servicePanels = gsap.utils.toArray(".home-three-brand-item", brandingStack);
-
-          if (servicePanels.length > 1) {
-            var brandingMedia = gsap.matchMedia();
-
-            brandingMedia.add("(min-width: 992px) and (prefers-reduced-motion: no-preference)", function() {
-              brandingStack.classList.add("is-stacked");
-              gsap.set(servicePanels, {
-                autoAlpha: 1,
-                yPercent: 100,
-                zIndex: function(index) {
-                  return index + 1;
-                }
-              });
-              gsap.set(servicePanels[0], { yPercent: 0 });
-
-              var brandingTimeline = gsap.timeline({
-                scrollTrigger: {
-                  trigger: brandingStack,
-                  start: "top top",
-                  end: function() {
-                    return "+=" + window.innerHeight * (servicePanels.length - 1);
-                  },
-                  pin: true,
-                  pinSpacing: true,
-                  anticipatePin: 1,
-                  scrub: 1,
-                  invalidateOnRefresh: true
-                }
-              });
-
-              servicePanels.slice(1).forEach(function(panel, index) {
-                brandingTimeline.fromTo(panel, {
-                  yPercent: 100
-                }, {
-                  yPercent: 0,
-                  duration: 1,
-                  ease: "none"
-                }, index);
-              });
-
-              return function() {
-                brandingStack.classList.remove("is-stacked");
-              };
-            });
-          }
-        }
-
         /* ===============================
            WORD SCROLL ANIMATION
         =============================== */

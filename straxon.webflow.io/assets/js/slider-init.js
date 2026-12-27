@@ -169,6 +169,30 @@
             });
         }
 
+        // Home three service showcase: 1, 2, 3, or 4 cards by viewport width.
+        if ($('.home-three-service-swiper').length) {
+            var homeThreeServiceSwiper = new Swiper('.home-three-service-swiper', {
+                speed: 650,
+                slidesPerView: 1,
+                spaceBetween: 0,
+                grabCursor: true,
+                keyboard: {
+                    enabled: true,
+                },
+                breakpoints: {
+                    768: {
+                        slidesPerView: 2,
+                    },
+                    992: {
+                        slidesPerView: 3,
+                    },
+                    1200: {
+                        slidesPerView: 4,
+                    },
+                },
+            });
+        }
+
         /**
          * 6. Process Slider
          * Displays process steps with navigation
